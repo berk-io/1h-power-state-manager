@@ -1,0 +1,4 @@
+pystray
+keyboard
+Pillow
+pywin32

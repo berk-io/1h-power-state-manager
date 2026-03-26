@@ -1,0 +1,11 @@
+# Python temporary files
+__pycache__/
+
+# PyInstaller build folders and files
+build/
+dist/
+*.spec
+*.exe
+
+# VS Code settings
+.vscode/
